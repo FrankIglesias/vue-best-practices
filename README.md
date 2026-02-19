@@ -1,4 +1,4 @@
-# vue-best-practices skill repo (Claude Code compatible)
+# vue-best-practices skill repo
 
 This repository is structured as a standard Agent Skill source for Claude Code.
 
